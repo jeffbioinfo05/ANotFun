@@ -1,0 +1,21 @@
+# Dados de entrada e resultados
+data/proteomes/*
+!data/proteomes/.gitkeep
+resources/db/*
+!resources/db/.gitkeep
+results/
+logs/
+
+# Snakemake
+.snakemake/
+
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente
+.env
+*.log
+
+# Cópia compactada (não versionar)
+anotfun.zip

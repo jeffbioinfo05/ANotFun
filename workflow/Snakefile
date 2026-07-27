@@ -1,0 +1,23 @@
+# ============================================================
+# ANotFun — Snakemake pipeline
+# ANalysis of the Fungal pathogenome
+# Virulence & antifungal resistance from predicted proteomes,
+# comparing multiple gene-prediction tools per isolate.
+# ============================================================
+from snakemake.utils import min_version
+min_version("7.0")
+
+configfile: "config/config.yaml"
+
+include: "rules/common.smk"
+include: "rules/qc.smk"
+include: "rules/virulence.smk"
+include: "rules/resistance.smk"
+include: "rules/functional.smk"
+include: "rules/compare.smk"
+include: "rules/report.smk"
+
+rule all:
+    input:
+        f"{OUT}/report/anotfun_report.html",
+        f"{OUT}/report/summary_combined.tsv",

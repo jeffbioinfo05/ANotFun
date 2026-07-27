@@ -1,0 +1,9 @@
+name: anotfun-chroquetas
+channels: [conda-forge, bioconda]
+dependencies:
+  - miniprot
+  - diamond
+  - python>=3.9
+# NOTE: ChroQueTas itself must be installed per its official repository
+# (https://github.com/nmquijada/ChroQueTas) and ChroQueTas.sh must be on
+# PATH. FungAMR is downloaded automatically at install time.

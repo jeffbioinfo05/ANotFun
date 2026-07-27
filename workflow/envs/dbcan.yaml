@@ -1,0 +1,4 @@
+name: anotfun-dbcan
+channels: [conda-forge, bioconda]
+dependencies:
+  - dbcan

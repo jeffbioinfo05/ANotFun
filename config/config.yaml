@@ -1,0 +1,42 @@
+# ============================================================
+# ANotFun — main configuration
+# ANalysis of the Fungal pathogenome
+# Virulence & antifungal resistance from predicted proteomes,
+# comparing multiple gene-prediction tools per isolate.
+# ============================================================
+
+# Sample sheet (TSV). Columns: sample, isolate, predictor, proteome, species, busco_lineage
+samples: "config/samples.tsv"
+
+# Output directory
+outdir: "results"
+
+# ---------- Databases (see docs/databases.md) ----------
+databases:
+  phibase: "resources/db/phibase.faa"   # PHI-base protein FASTA
+  dfvf:    "resources/db/dfvf.faa"       # DFVF protein FASTA
+  # FungAMR and dbCAN are managed by their own tools.
+
+# ---------- Virulence (DIAMOND blastp, by homology) ----------
+virulence:
+  evalue: 1.0e-5
+  min_pident: 30        # minimum % identity
+  min_qcov: 50          # minimum % query coverage
+  max_target_seqs: 5
+
+# ---------- Resistance (ChroQueTas + FungAMR, point mutations) ----------
+resistance:
+  chroquetas_cmd: "ChroQueTas.sh"   # ChroQueTas command/path on PATH
+  extra_args: ""                    # extra args (e.g. tool threads)
+
+# ---------- Quality control ----------
+qc:
+  run_busco: true
+  default_lineage: "fungi_odb10"    # override per sample in the sheet
+
+# ---------- Functional annotation (optional / heavy) ----------
+functional:
+  run_dbcan: false      # CAZymes (dbCAN)
+
+# ---------- Resources ----------
+threads: 8

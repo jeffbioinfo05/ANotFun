@@ -1,0 +1,6 @@
+sample	isolate	predictor	proteome	species	busco_lineage
+B8441_funannotate	B8441	funannotate	data/proteomes/B8441_funannotate.faa	Candida auris	saccharomycetes_odb10
+B8441_braker3	B8441	braker3	data/proteomes/B8441_braker3.faa	Candida auris	saccharomycetes_odb10
+B8441_helixer	B8441	helixer	data/proteomes/B8441_helixer.faa	Candida auris	saccharomycetes_odb10
+Af293_funannotate	Af293	funannotate	data/proteomes/Af293_funannotate.faa	Aspergillus fumigatus	eurotiomycetes_odb10
+Af293_braker3	Af293	braker3	data/proteomes/Af293_braker3.faa	Aspergillus fumigatus	eurotiomycetes_odb10

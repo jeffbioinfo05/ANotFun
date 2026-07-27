@@ -1,0 +1,4 @@
+name: anotfun-busco
+channels: [conda-forge, bioconda]
+dependencies:
+  - busco=5.7

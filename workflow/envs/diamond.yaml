@@ -1,0 +1,4 @@
+name: anotfun-diamond
+channels: [conda-forge, bioconda]
+dependencies:
+  - diamond=2.1
